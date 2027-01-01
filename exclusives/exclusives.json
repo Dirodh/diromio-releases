@@ -55,15 +55,15 @@
       "curatedStreams": {
         "uhd4k": {
           "filenameContains": "Avengers.Doomsday.2026.2160p.DCP.SDR.AC3.H265-AOC.mkv",
-          "sizeMinGib": 30.0,
-          "sizeMaxGib": 35.0,
+          "sizeMinGib": 29.5,
+          "sizeMaxGib": 31.5,
           "expectedSizeGib": 30.263,
           "resolution": 2160
         },
         "hd1080p": {
           "filenameContains": "Avengers.Doomsday.2026.1080p.H264.AC3.mkv",
-          "sizeMinGib": 12.0,
-          "sizeMaxGib": 15.5,
+          "sizeMinGib": 12.8,
+          "sizeMaxGib": 13.6,
           "expectedSizeGib": 13.205,
           "resolution": 1080
         }
