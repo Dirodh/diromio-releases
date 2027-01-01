@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2027-01-01T00:00:00Z",
+  "exclusives": [
+    {
+      "id": "exclusive-01-doomsday",
+      "imdbId": "tt21357150",
+      "type": "movie",
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "runtime": "150 min",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "enabled": true,
+      "badge": "DIROMIO EXCLUSIVE #1",
+      "message": "Doomsday in 4K \u2014 our first exclusive. Courtesy of Scope's security team.",
+      "startsAt": "2027-01-01T00:00:00Z",
+      "bannerPinUntil": "2027-01-11T00:00:00Z",
+      "expiresAt": "2027-01-21T00:00:00Z",
+      "top10Decay": [
+        {
+          "fromDay": 1,
+          "toDay": 5,
+          "rank": 1
+        },
+        {
+          "fromDay": 6,
+          "toDay": 8,
+          "rank": 2
+        },
+        {
+          "fromDay": 9,
+          "toDay": 11,
+          "rank": 3
+        },
+        {
+          "fromDay": 12,
+          "toDay": 14,
+          "rank": 5
+        },
+        {
+          "fromDay": 15,
+          "toDay": 17,
+          "rank": 7
+        },
+        {
+          "fromDay": 18,
+          "toDay": 20,
+          "rank": 9
+        }
+      ],
+      "curatedStreams": {
+        "uhd4k": {
+          "filenameContains": "Avengers.Doomsday.2026.2160p.DCP.SDR.AC3.H265-AOC.mkv",
+          "sizeMinGib": 30.0,
+          "sizeMaxGib": 35.0,
+          "expectedSizeGib": 30.263,
+          "resolution": 2160
+        },
+        "hd1080p": {
+          "filenameContains": "Avengers.Doomsday.2026.1080p.H264.AC3.mkv",
+          "sizeMinGib": 12.0,
+          "sizeMaxGib": 15.5,
+          "expectedSizeGib": 13.205,
+          "resolution": 1080
+        }
+      },
+      "curatedSubtitle": {
+        "url": "https://raw.githubusercontent.com/Dirodh/diromio-releases/main/exclusives/tt21357150-en.srt",
+        "language": "en",
+        "label": "English (Diromio Synced)"
+      }
+    }
+  ]
+}
