@@ -15,42 +15,19 @@
         "Sci-Fi"
       ],
       "enabled": true,
+      "allowRetailDigitalUpgrade": true,
       "badge": "DIROMIO EXCLUSIVE #1",
       "message": "Doomsday in 4K \u2014 our first exclusive. Courtesy of Scope's security team.",
       "startsAt": "2027-01-01T00:00:00Z",
       "bannerPinUntil": "2027-01-11T00:00:00Z",
       "expiresAt": "2027-01-21T00:00:00Z",
       "top10Decay": [
-        {
-          "fromDay": 1,
-          "toDay": 5,
-          "rank": 1
-        },
-        {
-          "fromDay": 6,
-          "toDay": 8,
-          "rank": 2
-        },
-        {
-          "fromDay": 9,
-          "toDay": 11,
-          "rank": 3
-        },
-        {
-          "fromDay": 12,
-          "toDay": 14,
-          "rank": 5
-        },
-        {
-          "fromDay": 15,
-          "toDay": 17,
-          "rank": 7
-        },
-        {
-          "fromDay": 18,
-          "toDay": 20,
-          "rank": 9
-        }
+        { "fromDay": 1, "toDay": 5, "rank": 1 },
+        { "fromDay": 6, "toDay": 8, "rank": 2 },
+        { "fromDay": 9, "toDay": 11, "rank": 3 },
+        { "fromDay": 12, "toDay": 14, "rank": 5 },
+        { "fromDay": 15, "toDay": 17, "rank": 7 },
+        { "fromDay": 18, "toDay": 20, "rank": 9 }
       ],
       "curatedStreams": {
         "uhd4k": {
