@@ -15,7 +15,7 @@
                                           "Sci-Fi"
                                       ],
                            "enabled":  true,
-                           "allowRetailDigitalUpgrade":  true,
+                           "allowRetailDigitalUpgrade":  false,
                            "badge":  "DIROMIO EXCLUSIVE #1",
                            "message":  "4K (30 GB) & HD (13 GB) — still in cinemas, before Disney+. Courtesy of Scope\u0027s security team.",
                            "startsAt":  "2027-01-01T00:00:00Z",
